@@ -3,7 +3,7 @@
 2nd-year Computer Science (Co-op) student at **McMaster University**, focused on software engineering, cloud infrastructure, and applied AI. Currently seeking a co-op opportunity for **2027**!
 
 - ☁️ **Certified:** AWS Certified Cloud Practitioner *(preparing for AWS Associate)*
-- 🌱 **Currently building:** AWS Cloud Resume Challenge & Hereafter *(full-stack web archive)*
+- 🌱 **Currently building:** AWS Cloud Resume Challenge *(full-stack web archive)*
 - 🔭 **Currently learning:** Data Structures & Algorithms, serverless AWS architecture, and LLM / RAG applications
 - 💬 **Ask me about:** AWS fundamentals, full-stack web dev, and Linux/Bash automation
 - 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/erin-sobers/)
